@@ -11,8 +11,6 @@ See [action.yml](action.yml) for more detailed information.
 - status: Douban data status, enum value: mark, doing, done, default `done`
 - format: Douban data store format, enum value：csv, json, notion, neodb default `csv`
 - dir: Target where douban data sync to. It's a file path for `csv` and `json` format, and a notion database id for `notion` format. 
-- `posterBaseUrl`: Public cover image URL prefix for CSV, JSON, and Notion, default `https://dou-img.imnerd.org`.
-- `posterFetchAPI`: Fill API URL prefix for CSV, JSON, and Notion, default `https://fetch-dou-img.imnerd.org`. Called only for a missing image during sync, never by visitors.
 - notion_token: Notion Integration Token
 - neodb_token: NeoDB Access Token
 
