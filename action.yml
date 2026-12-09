@@ -22,6 +22,14 @@ inputs:
     description: "Target where douban data sync to. It's a file path for `csv` and `json` format, and a notion database id for `notion` format."
     default: ./
     required: true
+  posterBaseUrl:
+    description: "Public URL prefix for CSV cover images."
+    default: https://dou-img.imnerd.org
+    required: false
+  posterFetchAPI:
+    description: "URL prefix for the API that fills missing CSV cover images."
+    default: https://fetch-dou-img.imnerd.org
+    required: false
   notion_token:
     description:  "Notion Integration Token"
     required: false
