@@ -23,11 +23,11 @@ inputs:
     default: ./
     required: true
   posterBaseUrl:
-    description: "Public URL prefix for CSV cover images."
+    description: "Public URL prefix for CSV, JSON, and Notion cover images."
     default: https://dou-img.imnerd.org
     required: false
   posterFetchAPI:
-    description: "URL prefix for the API that fills missing CSV cover images."
+    description: "URL prefix for the API that fills missing covers for CSV, JSON, and Notion."
     default: https://fetch-dou-img.imnerd.org
     required: false
   notion_token:
